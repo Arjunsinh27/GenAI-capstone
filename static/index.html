@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manufacturing IoT Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🏭 Manufacturing IoT Assistant</h1>
+            <p>Ask questions about machine performance, anomalies, and maintenance</p>
+            <button id="resetBtn" class="reset-btn">New Conversation</button>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chatContainer">
+            <!-- Welcome message -->
+            <div class="message assistant-message">
+                <div class="message-content">
+                    <strong>Assistant:</strong>
+                    <p>Hello! I can help you analyze manufacturing sensor data. Ask me about:</p>
+                    <ul>
+                        <li>Machine status and anomalies</li>
+                        <li>Sensor trends and patterns</li>
+                        <li>Maintenance recommendations</li>
+                        <li>Troubleshooting failures</li>
+                    </ul>
+                    <p><em>Try: "Show all anomalies" or "What's the status of Machine-01?"</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <div class="input-container">
+                <textarea 
+                    id="userInput" 
+                    placeholder="Ask about machines, sensors, anomalies..." 
+                    rows="2"
+                ></textarea>
+                <button id="sendBtn" class="send-btn">Send</button>
+            </div>
+            <div class="status" id="status"></div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
